@@ -1,0 +1,6 @@
+Commandas to execute while running :-
+Step 1:-    .\venv\Scripts\Activate.ps1
+
+Step 2 :-   cd src
+
+Step 3 :-   Python eda.py 

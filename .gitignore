@@ -1,0 +1,26 @@
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Dataset files
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
