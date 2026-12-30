@@ -1,6 +1,15 @@
 Commandas to execute while running :-
 Step 1:-    .\venv\Scripts\Activate.ps1
 
-Step 2 :-   cd src
+Step 2 :- streamlit app.py 
 
-Step 3 :-   Python eda.py 
+
+Libraries That Are Required :-
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+xgboost
+matplotlib
+seaborn
